@@ -1,0 +1,22 @@
+{
+ "name": "English Quest",
+ "short_name": "English Quest",
+ "lang": "tr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fdf6e6",
+ "theme_color": "#14254c",
+ "icons": [
+  {
+   "src": "simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
