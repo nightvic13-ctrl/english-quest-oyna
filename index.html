@@ -1,18 +1,18 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>English Quest</title><meta name="robots" content="noindex"><meta name="theme-color" content="#14254c">
+<title>English Quest</title><meta name="robots" content="noindex"><meta name="theme-color" content="#FFF7E6">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="simge-192.png"><link rel="apple-touch-icon" href="simge-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="English Quest">
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fdf6e6;color:#14254c;font:1.0625rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:1rem}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FFF7E6;color:#172D43;font:1.0625rem/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:1rem}
 main{width:100%;max-width:24rem;text-align:center}img{width:7rem;height:7rem}h1{font-family:Cambria,Georgia,serif;margin:.4rem 0}
-input,button{width:100%;font:inherit;font-size:1.15rem;min-height:3.2rem;border-radius:14px;border:2px solid #14254c;padding:.5rem 1rem;text-align:center;margin-top:.7rem}
-button{background:#14254c;color:#fff;font-weight:700}button:disabled{opacity:.6}#not{min-height:3rem;color:#a02d22;font-weight:600}
+input,button{width:100%;font:inherit;font-size:1.15rem;min-height:3.2rem;border-radius:14px;border:2px solid #172D43;padding:.5rem 1rem;text-align:center;margin-top:.7rem}
+button{background:#09645F;color:#fff;font-weight:700}button:disabled{opacity:.6}#not{min-height:3rem;color:#a02d22;font-weight:600}
 </style></head><body><main><img src="simge-192.png" alt=""><h1>English Quest</h1>
 <form id="f" hidden><label for="s">Sana verilen şifreyi yaz.</label><input id="s" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="xxxx-xxxx-xxxx"><button id="b">Aç</button></form>
 <p id="not" role="alert">Açılıyor…</p></main>
 <script>
-const D = {"tuz": "54yyq+aad2V9Zu7MFiqwPg==", "tur": 600000, "iv": "hC2X3+ZvWkY+LzPQ", "dosya": "oyun-409a4ec0bdfa.bin", "anahtarlar": [["IqbHLDaVioSRTPE/", "Ph0xmnvbFUTfG2/xQ/WaGSJ9b9Fl3VxBOzPSu2mQrSXXzKL1W/0QTzVEyXjGRT4q"], ["NucEk275dLYCraoJ", "WCx2GY4xInb4vagldRqx9j0ZCuewBAHeQjSXbEyTZ5gj7LPNm/cLTTMYPX5OO3oA"], ["GCeQ4w8zQF/DT4i/", "iTDg9JTPTM0tzuZFrUHmHuuudR7WMsQxXMGLFYMt2iZ49HHBjp/ltte5amIwbI7G"], ["iuM7bL7NFsw5X+FG", "a7YpN+Oh3BNyri3OWYOJDl4zpAWEfEPHUQGS1i77GRLo4Hdsr9S6hxviSkYb6bdQ"], ["Vtb142PUTYHrKJk8", "8MnuvL7MHVcGWbvnaixVWLknbUS2j0tmJZ8h1g4PUalJRC+e7gR9k8VeTwJm/mjA"]]}, KEY = 'english-quest.anahtar', $ = i => document.getElementById(i);
+const D = {"tuz": "54yyq+aad2V9Zu7MFiqwPg==", "tur": 600000, "iv": "XCyZUn0zqxbQoOeh", "dosya": "oyun-722ac6af72f8.bin", "anahtarlar": [["hrV/0O1ZQxg7/3LE", "UWndndsCdJ7EB/iS0OWIISJKF/aX2SSKusAFYai7j0U1uy2Zs6vo6PfTN2AEmBhf"], ["xqmP1XweXu/wRL3H", "Al3cVtIW2fDPW72Ji/ZsXysHwbkaHvJIxrCbY+jCVS6aXl0ShZuOLiGdUhvClaYU"], ["7TWNfOMv5mAFJESr", "NUiPWse7+pnplBSsnDugzSOSyb8BAnfMeVrMW8Rbuio9QwtCliWO+hFZ0+cgPv8y"], ["+X2Hk7qF/3ssu0F2", "4CbnLw5sWv0dhmY2K/g/BDhsEHEp3e4yDto+715I2KBRdjWtr0ob+ATVLxWG3PR8"], ["D9TK1yyxxVr7Vq5J", "alBwXPPksCFgJikRTYzFVO+QCluJw22+19RBsRT+yXGfyT6mimOvEm9MOnhiBpJD"]]}, KEY = 'english-quest.anahtar', $ = i => document.getElementById(i);
 const un = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), b64 = u => btoa(String.fromCharCode(...u));
 const gcm = async (raw, iv, data) => new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']), data));
 async function derive(pw) {
